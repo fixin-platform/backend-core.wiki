@@ -1,1 +1,1 @@
-Welcome to the backend-core wiki! test
+Welcome to the backend-core wiki!
